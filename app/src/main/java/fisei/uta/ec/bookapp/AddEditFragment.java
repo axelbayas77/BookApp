@@ -73,7 +73,7 @@ public class AddEditFragment extends Fragment implements LoaderManager.LoaderCal
                 if (hasUnsavedChanges()) {
                     showUnsavedChangesDialog();
                 } else {
-                    parentFragmentManager.popBackStack();
+                    getParentFragmentManager().popBackStack();
                 }
             }
         };
@@ -273,7 +273,7 @@ public class AddEditFragment extends Fragment implements LoaderManager.LoaderCal
                 .setTitle(R.string.unsaved_changes_title)
                 .setMessage(R.string.unsaved_changes_message)
                 .setPositiveButton(R.string.exit_without_saving, (dialog, which) ->
-                        parentFragmentManager.popBackStack())
+                        getParentFragmentManager().popBackStack()
                 .setNegativeButton(R.string.continue_editing, null)
                 .show();
     }

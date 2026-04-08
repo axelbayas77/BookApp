@@ -28,8 +28,12 @@
     <string name="undo">DESHACER</string>
     <string name="error_name_required">El nombre es obligatorio</string>
     <string name="error_email_invalid">Ingrese un email valido</string>
-    <string name="error_phone_invalid">Ingrese un telefono de 10 digitos</string>
+    <string name="error_phone_invalid">El telefono debe tener exactamente 10 digitos</string>
     <string name="error_zip_invalid">Ingrese un ZIP de 5 digitos</string>
+    <string name="unsaved_changes_title">Cambios no guardados</string>
+    <string name="unsaved_changes_message">Hay cambios no guardados. Desea salir sin guardar?</string>
+    <string name="exit_without_saving">Salir sin guardar</string>
+    <string name="continue_editing">Continuar editando</string>
     <string name="invalid_query_uri">Invalid query Uri:</string>
     <string name="invalid_insert_uri">Invalid insert Uri:</string>
     <string name="invalid_update_uri">Invalid update Uri:</string>
@@ -37,6 +41,4 @@
     <string name="insert_failed">Insert failed: s</string>
     <string name="add_contact_description">Agregar</string>
     <string name="save_button_description">Guardar</string>
-
-
 </resources>
