@@ -128,6 +128,12 @@ public class AddEditFragment extends Fragment implements LoaderManager.LoaderCal
 
     private void updateSaveButtonFAB(){
         String input = nameTextInputLayout.getEditText().getText().toString();
+        String input1 = nameTextInputLayout.getEditText().getText().toString();
+        String input2 = nameTextInputLayout.getEditText().getText().toString();
+        String input3 = nameTextInputLayout.getEditText().getText().toString();
+        String input4 = nameTextInputLayout.getEditText().getText().toString();
+        String input5 = nameTextInputLayout.getEditText().getText().toString();
+
 
         if (input.trim().length() != 0)
             saveContactFAB.show();
@@ -160,6 +166,9 @@ public class AddEditFragment extends Fragment implements LoaderManager.LoaderCal
         String city = getTrimmedText(cityTextInputLayout);
         String state = getTrimmedText(stateTextInputLayout);
         String zip = getTrimmedText(zipTextInputLayout);
+        String cambios = getTrimmedText(nameTextInputLayout);
+        String normalizado = getTrimmedText(phoneTextInputLayout);
+        Stir
 
         ContentValues contentValues =  new ContentValues();
         contentValues.put(DatabaseDescription.Contact.COLUMN_NAME, name);
