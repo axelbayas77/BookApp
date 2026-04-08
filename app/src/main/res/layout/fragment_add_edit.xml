@@ -17,7 +17,6 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Name Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/nameTextInputLayout"
                 android:layout_width="match_parent"
@@ -31,10 +30,8 @@
                     android:layout_height="wrap_content"
                     android:inputType="textPersonName"
                     android:textSize="18sp" />
-
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Phone Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/phoneTextInputLayout"
                 android:layout_width="match_parent"
@@ -46,13 +43,11 @@
                     android:id="@+id/phoneEditText"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:digits="0123456789"
-                    android:inputType="number"
-                    android:maxLength="10"
+                    android:digits="0123456789 -"
+                    android:inputType="phone"
                     android:textSize="18sp" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Email Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/emailTextInputLayout"
                 android:layout_width="match_parent"
@@ -68,7 +63,6 @@
                     android:textSize="18sp" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Street Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/streetTextInputLayout"
                 android:layout_width="match_parent"
@@ -83,7 +77,6 @@
                     android:textSize="18sp" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- City Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/cityTextInputLayout"
                 android:layout_width="match_parent"
@@ -98,7 +91,6 @@
                     android:textSize="18sp" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- State Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/stateTextInputLayout"
                 android:layout_width="match_parent"
@@ -113,7 +105,6 @@
                     android:textSize="18sp" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Zip Field -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/zipTextInputLayout"
                 android:layout_width="match_parent"
