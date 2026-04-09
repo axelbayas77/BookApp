@@ -1,0 +1,9 @@
+1. Cuando el usuario guarda un contacto, en AddEditFragment se ejecuta el evento del FloatingActionButton llamado saveContactButtonClicked. Primero se oculta el teclado y luego se llama al metodo saveContact(). En saveContact() se ejecuta validateInputs() para validar nombre, email, telefono y ZIP. En el caso del telefono primero se normaliza con normalizePhone()
+
+2. Los datos del contacto se almacenan usando ContentValues, ContentResolver, AddressBookContentProvider y SQLite. AddEditFragment arma un ContentValues con name, phone, email, street, city, state y zip. Ese ContentValues se envia mediante el ContentResolver al AddressBookContentProvider. 
+
+3. La navegacion entre pantallas se realiza con Fragments y FragmentTransaction en MainActivity. Cuando se selecciona un contacto desde ContactsFragment, MainActivity llama a displayContact() para mostrar DetailFragment. Cuando se desea agregar o editar, MainActivity llama a displayAddEditFragment() para mostrar AddEditFragment. 
+
+4. Si una operacion costosa se ejecuta en la interfaz UI, la aplicacion puede ponerse lenta o congelarse temporalmente. Esto ocurre porque el hilo principal tambien se encarga de dibujar la pantalla y responder a los eventos del usuario. Si ese hilo se bloquea con una tarea pesada, la app deja de responder con fluidez e incluso puede mostrar un ANR.
+
+

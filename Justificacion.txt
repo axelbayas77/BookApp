@@ -1,0 +1,24 @@
+Los cambios los realice principalmente en AddEditFragment.java, fragment_add_edit.xml y strings.xml.
+
+Elegi AddEditFragment.java porque en ese fragment se encuentra el formulario de ingreso y edicion de contactos. Ahi ya existia la logica del guardado, por eso era el lugar correcto para agregar la normalizacion del telefono, las nuevas validaciones y la deteccion de cambios no guardados sin alterar la arquitectura principal del proyecto.
+
+En fragment_add_edit.xml modifique el campo del telefono para permitir espacios y guiones, ya que el nuevo requerimiento indica que el usuario puede escribir el numero con esos caracteres. Tambien mantuve la restriccion numerica para el ZIP.
+
+En strings.xml agregue los nuevos mensajes de error y los textos del dialogo de cambios no guardados para no dejar mensajes escritos directamente en el codigo.
+
+Uno de los problemas encontrados fue que en la fase anterior el telefono estaba configurado para aceptar solo numeros, lo cual ya no era suficiente para este ejercicio. Lo resolvi cambiando el input del telefono y agregando el metodo normalizePhone(), que elimina espacios y guiones antes de validar y guardar.
+
+Otro problema fue detectar correctamente los cambios no guardados. No bastaba con saber si el usuario escribio algo, porque el enunciado indica que si vuelve exactamente al valor original ya no debe contarse como cambio. Lo resolvi guardando los valores originales del contacto al cargar el fragment y comparandolos con los valores actuales al intentar salir.
+
+Tambien tuve que asegurar que la comparacion del telefono fuera coherente con la implementacion real. Por eso comparo el telefono ya normalizado, de modo que si el usuario escribe el mismo numero con espacios o guiones, el sistema lo interpreta como el mismo valor real que se guardaria.
+
+
+
+
+
+
+
+
+
+
+
