@@ -272,8 +272,9 @@ public class AddEditFragment extends Fragment implements LoaderManager.LoaderCal
         new AlertDialog.Builder(requireContext())
                 .setTitle(R.string.unsaved_changes_title)
                 .setMessage(R.string.unsaved_changes_message)
-                .setPositiveButton(R.string.exit_without_saving, (dialog, which) ->
-                        getParentFragmentManager().popBackStack()
+                .setPositiveButton(R.string.exit_without_saving, (dialog, which) -> {
+                    getParentFragmentManager().popBackStack();
+                })
                 .setNegativeButton(R.string.continue_editing, null)
                 .show();
     }
